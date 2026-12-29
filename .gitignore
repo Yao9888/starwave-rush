@@ -1,0 +1,8 @@
+/Starwave-Rush.html
+/Starwave-*.json
+*.zip
+*.log
+__pycache__/
+.venv/
+.DS_Store
+Thumbs.db

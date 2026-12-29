@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh">
+  <meta charset="utf-8" /><title>星夜舞厅 · 沸点之夜</title>
+  <!-- CSS -->
+  <body>
+    <main id="app">
+      <canvas id="club" title="点人物查看故事 · 空格或空地打碟"></canvas>
+      <header>
+        <strong>★ 星夜舞厅 <small> 2006</small></strong
+        ><span id="day"></span><span>现金　<strong id="cash"></strong></span
+        ><span id="fans"></span><span id="crowd"></span>
+        <div style="margin-left: auto">
+          <input
+            id="vol"
+            title="音量"
+            type="range"
+            min="0"
+            max="100"
+            value="48"
+          />
+          <button id="music">♫ 音乐关</button> <button id="full">全屏</button>
+        </div>
+      </header>
+      <section id="person"></section>
+      <div id="liveclock"></div>
+      <button id="now"></button>
+      <div id="notice"></div>
+      <aside>
+        <nav id="tabs"></nav>
+        <section id="shop"></section>
+        <div id="goal"></div>
+      </aside>
+      <div id="toast"></div>
+      <footer>
+        <button id="pause">暂停</button><button id="speed">1×</button>
+        <div>
+          <small id="clock"></small>
+          <div id="meter"><div id="fill"></div></div>
+        </div>
+        <div id="report" style="flex: 1"></div>
+        <div>
+          <small id="combo">白线进绿区 · 按空格</small>
+          <div id="mix">
+            <div id="mark"></div>
+            <div id="needle"></div>
+          </div>
+        </div>
+        <button class="gold" id="scratch">◉ 打碟</button>
+      </footer>
+      <div id="bar">
+        <button id="setinfo" onclick="showBill()"></button
+        ><button
+          id="heat"
+          onclick="
+            unleash();
+            liveHud();
+          "
+          title="满热度后按 F 或点击爆发"
+        ></button
+        ><button id="crew" onclick="team()"></button
+        ><button onclick="journal()">
+          <span id="year"></span><span id="arc"></span></button
+        ><button class="gold" id="selectCard" onclick="mapBtn()">选路线</button
+        ><button onclick="s.ended ? finish() : objective()" id="task">
+          目标</button
+        ><button onclick="partyPage()" id="fest">主题夜</button>
+      </div>
+      <div id="modal" hidden><div id="paper"></div></div>
+      <input id="importer" type="file" accept=".json" />
+    </main>
+    <!-- GAME -->
+  </body>
+</html>
